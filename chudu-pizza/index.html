@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Чуду-пицца — Валдай | Вкусная пицца и уютная атмосфера</title>
+  <meta name="description" content="Кафе-пиццерия Чуду-пицца в Валдае. Свежая пицца, суши, домашняя еда. Комсомольский проспект, 56а. Доставка и самовывоз.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">🍕</span>
+        <span class="logo__text">Чуду-пицца</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#menu" class="nav__link">Меню</a>
+        <a href="#delivery" class="nav__link">Доставка</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <a href="tel:+79052393343" class="header__phone">
+        <span class="header__phone-icon">📞</span>
+        +7 (905) 239-33-43
+      </a>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__content">
+      <div class="hero__badge animate-fade-up">Семейное кафе в центре Валдая</div>
+      <h1 class="hero__title animate-fade-up delay-1">
+        Вкусная пицца<br>
+        <span class="hero__title-accent">с душой</span>
+      </h1>
+      <p class="hero__subtitle animate-fade-up delay-2">
+        Свежая выпечка, сытные блюда и уютная атмосфера.<br>
+        Приходите в гости или закажите с доставкой.
+      </p>
+      <div class="hero__actions animate-fade-up delay-3">
+        <a href="#menu" class="btn btn--primary">Смотреть меню</a>
+        <a href="tel:+79052393343" class="btn btn--outline">Позвонить</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Листайте вниз</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__content">
+          <span class="section-label animate-on-scroll">О кафе</span>
+          <h2 class="section-title animate-on-scroll">Добро пожаловать<br>в Чуду-пицца</h2>
+          <p class="about__text animate-on-scroll">
+            Мы — небольшое семейное кафе в самом центре Валдая. Готовим пиццу на тонком тесте, 
+            вкусные суши и домашние блюда. У нас всегда свежие продукты и тёплая атмосфера.
+          </p>
+          <p class="about__text animate-on-scroll">
+            Приходите с семьёй или друзьями — у нас есть уютные залы и возможность забрать заказ с собой.
+          </p>
+          <div class="about__features">
+            <div class="feature animate-on-scroll">
+              <div class="feature__icon">🔥</div>
+              <div class="feature__text">
+                <strong>Свежая выпечка</strong>
+                <span>Готовим каждый день</span>
+              </div>
+            </div>
+            <div class="feature animate-on-scroll">
+              <div class="feature__icon">🚚</div>
+              <div class="feature__text">
+                <strong>Доставка</strong>
+                <span>По Валдаю</span>
+              </div>
+            </div>
+            <div class="feature animate-on-scroll">
+              <div class="feature__icon">👨‍👩‍👧‍👦</div>
+              <div class="feature__text">
+                <strong>Для всей семьи</strong>
+                <span>Уютно и вкусно</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about__visual animate-on-scroll">
+          <div class="about__card">
+            <div class="about__card-inner">
+              <span class="about__card-emoji">🍕</span>
+              <h3>Пицца</h3>
+              <p>Классика и авторские рецепты</p>
+            </div>
+          </div>
+          <div class="about__card about__card--offset">
+            <div class="about__card-inner">
+              <span class="about__card-emoji">🍣</span>
+              <h3>Суши & Роллы</h3>
+              <p>Свежие и аппетитные</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label animate-on-scroll">Меню</span>
+        <h2 class="section-title animate-on-scroll">Что у нас есть</h2>
+        <p class="section-desc animate-on-scroll">Актуальное меню скоро появится. Пока можете позвонить и уточнить наличие блюд.</p>
+      </div>
+
+      <div class="menu__tabs animate-on-scroll">
+        <button class="menu__tab active" data-tab="pizza">Пицца</button>
+        <button class="menu__tab" data-tab="sushi">Суши & Роллы</button>
+        <button class="menu__tab" data-tab="other">Другое</button>
+      </div>
+
+      <!-- Pizza -->
+      <div class="menu__panel active" id="panel-pizza">
+        <div class="menu__grid">
+          <div class="menu-item animate-on-scroll">
+            <div class="menu-item__img">
+              <span>🍕</span>
+            </div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Маргарита</h3>
+              <p class="menu-item__desc">Томатный соус, моцарелла, томаты, орегано</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item animate-on-scroll">
+            <div class="menu-item__img">
+              <span>🍕</span>
+            </div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Пепперони</h3>
+              <p class="menu-item__desc">Томатный соус, моцарелла, пепперони</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item animate-on-scroll">
+            <div class="menu-item__img">
+              <span>🍕</span>
+            </div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Четыре сыра</h3>
+              <p class="menu-item__desc">Сливочный соус, моцарелла, дорблю, пармезан, чеддер</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item animate-on-scroll">
+            <div class="menu-item__img">
+              <span>🍕</span>
+            </div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Мясная</h3>
+              <p class="menu-item__desc">Томатный соус, моцарелла, ветчина, колбаски, бекон</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item animate-on-scroll">
+            <div class="menu-item__img">
+              <span>🍕</span>
+            </div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Грибная</h3>
+              <p class="menu-item__desc">Сливочный соус, моцарелла, шампиньоны, лук</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item animate-on-scroll">
+            <div class="menu-item__img">
+              <span>🍕</span>
+            </div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Барбекю</h3>
+              <p class="menu-item__desc">Соус барбекю, моцарелла, курица, бекон, лук</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sushi -->
+      <div class="menu__panel" id="panel-sushi">
+        <div class="menu__grid">
+          <div class="menu-item">
+            <div class="menu-item__img"><span>🍣</span></div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Филадельфия</h3>
+              <p class="menu-item__desc">Лосось, сыр, огурец, рис, нори</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__img"><span>🍣</span></div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Калифорния</h3>
+              <p class="menu-item__desc">Краб, авокадо, огурец, икра масаго</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__img"><span>🍣</span></div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Дракон</h3>
+              <p class="menu-item__desc">Угорь, авокадо, сыр, соус унаги</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__img"><span>🍣</span></div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Сяке маки</h3>
+              <p class="menu-item__desc">Лосось, рис, нори</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Other -->
+      <div class="menu__panel" id="panel-other">
+        <div class="menu__grid">
+          <div class="menu-item">
+            <div class="menu-item__img"><span>🥗</span></div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Цезарь</h3>
+              <p class="menu-item__desc">Курица, салат, сыр, соус цезарь, сухарики</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__img"><span>🍲</span></div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Суп дня</h3>
+              <p class="menu-item__desc">Уточняйте у администратора</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__img"><span>🥞</span></div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Блинчики</h3>
+              <p class="menu-item__desc">С начинкой на выбор</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight">— г</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__img"><span>🍹</span></div>
+            <div class="menu-item__body">
+              <h3 class="menu-item__title">Напитки</h3>
+              <p class="menu-item__desc">Чай, кофе, лимонады, соки</p>
+              <div class="menu-item__footer">
+                <span class="menu-item__price">— ₽</span>
+                <span class="menu-item__weight"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__note animate-on-scroll">
+        <p>📋 Меню находится в разработке. Актуальные цены и наличие блюд уточняйте по телефону <a href="tel:+79052393343">+7 (905) 239-33-43</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Delivery -->
+  <section class="delivery section" id="delivery">
+    <div class="container">
+      <div class="delivery__card animate-on-scroll">
+        <div class="delivery__content">
+          <span class="section-label">Доставка и самовывоз</span>
+          <h2 class="section-title">Закажите любимые блюда<br>не выходя из дома</h2>
+          <p>Мы доставляем по Валдаю. Также вы можете забрать заказ самостоятельно — будет ещё быстрее и выгоднее.</p>
+          <ul class="delivery__list">
+            <li>Доставка по городу</li>
+            <li>Самовывоз без очереди</li>
+            <li>Оплата наличными или картой</li>
+          </ul>
+          <a href="tel:+79052393343" class="btn btn--primary">Заказать по телефону</a>
+        </div>
+        <div class="delivery__visual">
+          <div class="delivery__icon">🛵</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section class="contacts section" id="contacts">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label animate-on-scroll">Контакты</span>
+        <h2 class="section-title animate-on-scroll">Как нас найти</h2>
+      </div>
+      <div class="contacts__grid">
+        <div class="contacts__info animate-on-scroll">
+          <div class="contact-item">
+            <div class="contact-item__icon">📍</div>
+            <div>
+              <strong>Адрес</strong>
+              <p>г. Валдай, Комсомольский проспект, 56а</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">📞</div>
+            <div>
+              <strong>Телефон</strong>
+              <p><a href="tel:+79052393343">+7 (905) 239-33-43</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">🕐</div>
+            <div>
+              <strong>Режим работы</strong>
+              <p>Ежедневно с 9:00 до 23:00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item__icon">💬</div>
+            <div>
+              <strong>ВКонтакте</strong>
+              <p><a href="https://vk.com/club33352079" target="_blank" rel="noopener">Группа ВК</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="contacts__map animate-on-scroll">
+          <iframe 
+            src="https://yandex.ru/map-widget/v1/?ll=33.2464%2C57.9803&z=16&pt=33.2464,57.9803,pm2rdm"
+            width="100%" 
+            height="100%" 
+            frameborder="0"
+            allowfullscreen
+            title="Карта — Чуду-пицца Валдай">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__icon">🍕</span>
+        <span>Чуду-пицца</span>
+      </div>
+      <p class="footer__copy">© 2026 Чуду-пицца, Валдай. Все права защищены.</p>
+      <a href="tel:+79052393343" class="footer__phone">+7 (905) 239-33-43</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
